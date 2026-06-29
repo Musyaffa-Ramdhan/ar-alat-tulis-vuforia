@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3946201288970379240
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -6881092338807513124, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 47e167f670d2b1e4cb8f6ad06e2f197a, type: 2}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.27
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.9922059
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.87
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3910990755373119420, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3140256150012877156, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 47e167f670d2b1e4cb8f6ad06e2f197a, type: 2}
+    - target: {fileID: -2846607721828910354, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 47e167f670d2b1e4cb8f6ad06e2f197a, type: 2}
+    - target: {fileID: -825104434418895905, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 47e167f670d2b1e4cb8f6ad06e2f197a, type: 2}
+    - target: {fileID: 6040542717823409463, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 47e167f670d2b1e4cb8f6ad06e2f197a, type: 2}
+    - target: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      propertyPath: m_Name
+      value: animasi_buku_FINAL 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: -4748361991329772099, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2617089343477684609}
+    - targetCorrespondingSourceObject: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8016693171937053830}
+    - targetCorrespondingSourceObject: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1785423084069205213}
+    - targetCorrespondingSourceObject: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4360551954801401420}
+  m_SourcePrefab: {fileID: -4161369568681901532, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+--- !u!1 &5727053328090357679 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8771091787928289351, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+  m_PrefabInstance: {fileID: 3946201288970379240}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2617089343477684609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5727053328090357679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b820417cb73fddb41bf4fa532622e1f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectName: Buku
+  description: Buku adalah kumpulan lembaran kertas berisi tulisan atau gambar, sumber
+    utama ilmu pengetahuan.
+  useLegacyAnimation: 1
+  legacyClipName: Action.001
+  floatHeight: 2
+  floatDuration: 0.4
+  paperChildNames: []
+--- !u!65 &8016693171937053830
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5727053328090357679}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 70.00004, y: 20, z: 100.00006}
+  m_Center: {x: -35.00001, y: 0.6124974, z: -0.0000038146973}
+--- !u!111 &1785423084069205213
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5727053328090357679}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: -8007246432657704322, guid: 9a9540f8ca1cb614c95c6a17864679dc, type: 3}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 0
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!114 &4360551954801401420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5727053328090357679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02a0f201a3b32f6448be8b28fd5b562d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
