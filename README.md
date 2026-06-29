@@ -2,6 +2,28 @@
 
 Aplikasi **Augmented Reality** edukatif yang menampilkan model 3D alat-alat tulis (buku, pensil, pulpen, penghapus, tempat pensil) di atas marker gambar. Saat objek di-tap, objek membesar, naik mendekat ke kamera, memutar animasi, dan menampilkan kartu informasi. Dibangun dengan Unity + Vuforia. Proyek mata kuliah Augmented Reality.
 
+## 📸 Tampilan Aplikasi
+
+| Beranda | Panduan Cara Pakai | Image Target (Marker) |
+|:---:|:---:|:---:|
+| ![Beranda](docs/home.jpg) | ![Cara Pakai](docs/cara-pakai.jpg) | ![Image Target](docs/image-target.jpg) |
+
+**Semua objek 3D muncul ketika marker di-scan kamera:**
+
+![Objek 3D muncul](docs/objek-muncul.jpg)
+
+### Interaksi objek — tap untuk memperbesar & memutar animasi
+
+| Pensil | Pulpen | Penghapus | Tempat Pensil |
+|:---:|:---:|:---:|:---:|
+| ![Pensil](docs/animasi-pensil.jpg) | ![Pulpen](docs/animasi-pulpen.jpg) | ![Penghapus](docs/animasi-penghapus.jpg) | ![Tempat Pensil](docs/animasi-tempat-pensil.jpg) |
+
+### Animasi buku — membuka halaman secara bertahap
+
+| 1 | 2 | 3 | 4 | Halaman akhir |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Buku 1](docs/buku-1.jpg) | ![Buku 2](docs/buku-2.jpg) | ![Buku 3](docs/buku-3.jpg) | ![Buku 4](docs/buku-4.jpg) | ![Buku 5](docs/buku-5.jpg) |
+
 ## Fitur Utama
 
 - **Image target tracking** menggunakan Vuforia (marker `Alat_Alat_Tulis`).
